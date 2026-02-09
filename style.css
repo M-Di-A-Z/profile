@@ -1,0 +1,150 @@
+@font-face {
+    font-family: 'myFont';
+    url('font.woff2') format('woff2');
+}
+
+
+header{
+  font-family: "fugaz one";
+  font-style: normal;
+  font-size: 40px;
+  font-weight: 100;
+  font-variant: normal;
+  color: #3A1924ff;
+  position: center;
+  width: 500px;   /* Définit la largeur */
+  margin: 0 auto;
+  text-align: center;
+}
+main{
+  font-family: "myFont";
+  font-style: normal;
+  font-size: 30px;
+  font-weight: 100;
+  font-variant: normal;
+  color: #1F2324ff
+}
+h1{
+  font-family: "fugaz one";
+  line-height: 1.5;
+  font-style: serif;
+  font-size: 35px;
+  font-weight: 100;
+  font-variant: normal;
+  color: #3A1924ff;
+}
+section{
+  font-family: 'myFont';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  color: #1F2324ff;
+  background-color: rgba(236, 231, 229, 0.5);
+}
+body {
+
+  font-family: 'myFont';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+  color: #1F2324ff;
+  background-color: rgba(236, 231, 229, 0.5);
+}
+
+p{
+  font-family: 'myFont';
+  font-style: italic;
+  font-weight: 200;
+  font-display: swap;
+  src: url(https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7W0Q5n-wU.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+  color: #1F2324ff;
+}
+img{
+  width: 410px;
+}
+link{
+  font-family: "fugaz one";
+  line-height: 1.5;
+  font-style: serif;
+  font-size: 15px;
+  color: #3A1924ff;
+  text-decoration: none;
+
+}
+
+ul{
+  list-style: none;
+  padding-left: 0px;
+}
+
+li{
+
+  font-family: "fugaz one";
+  font-style: normal, underline;
+  font-size: 15px;
+  font-weight: bold;
+  font-variant: normal;
+  color: #35472Bff;
+  text-decoration: none;
+  list-style: none;
+  display: inline-block;
+  padding: 0px 20px;
+  /* list-style-image: url("images/cristal-violet.png"); */
+}
+a {
+  text-decoration: none;
+  color: white;
+  background-color: cornflowerblue;
+  padding: 15px;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+
+li a:hover{
+ color:cornflowerblue;
+}
+.img-circle {
+  border-radius: 50%;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 50px;
+  border: 5px solid lightgrey;
+
+}
+
+.container {
+  width: 500px;   /* Définit la largeur */
+  margin: 0 auto; /* Définit automatiquement les marges à gauche/droite */
+  text-align: center;
+}
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
